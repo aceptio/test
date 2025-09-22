@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental PlayStation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Rental PS</div>
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#booking">Pemesanan</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <img src="images/playstation.jpg" alt="PlayStation">
+    <h1>Rental PlayStation 5 Terbaik</h1>
+    <button class="btn" onclick="scrollToBooking()">Sewa Sekarang</button>
+  </section>
+
+  <section id="booking" class="form-container">
+    <h2>Form Pemesanan</h2>
+    <form>
+      <label for="console">Pilih Konsol:</label>
+      <select id="console" name="console">
+        <option value="ps5">PlayStation 5</option>
+        <option value="ps5-slim">PlayStation 5 Slim</option>
+      </select>
+      <label for="duration">Durasi Sewa (hari):</label>
+      <input type="number" id="duration" name="duration" min="1" required>
+      <label for="price">Harga Total:</label>
+      <input type="text" id="price" name="price" disabled>
+      <button type="button" class="btn" onclick="sendToWhatsApp()">Pesan Lewat WhatsApp</button>
+    </form>
+  </section>
+
+  <section id="contact" class="form-container">
+    <h2>Kontak Kami</h2>
+    <p>WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a></p>
+    <p>Email: <a href="mailto:info@rentalps.com">info@rentalps.com</a></p>
+    <p>Lokasi:</p>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2519.2828663652!2d-0.1254873842462965!3d51.50853087963562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b3333333333%3A0xabcdef0123456789!2sContoh+Lokasi!5e0!3m2!1sen!2sid!4v1234567890"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Rental PlayStation. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    
